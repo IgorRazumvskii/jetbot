@@ -15,6 +15,7 @@ git clone https://github.com/MakVlad2003/robotics-course-macos.git ~/Documents/C
 2. [Лабораторная работа 2. Знакомство с роботом реальным и виртуальным](labs/lab02_sensors_actuators/README.md).
 3. [Лабораторная работа 3. Запуск и комплексирование одометрии](labs/lab03_odometry/README.md).
 4. [Лабораторная работа 4. Карта и локализация](labs/lab04_mapping/README.md).
+5. [Лабораторная работа 5. Навигация JetBot](labs/lab05_navigation/README.md).
 
 [Домашнее задание 2. Восстановление траектории из rosbag](homework/hw02_slam/README.md).
 
